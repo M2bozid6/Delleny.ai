@@ -24,7 +24,7 @@ Built on a precision RAG pipeline, Delleny delivers context-aware, source-ground
 ## ✨ Key Features
 
 - **🧠 Dual-Namespace RAG Routing** — FAISS vector store with strict metadata filtering isolates *General University Bylaws* from *Faculty of AI Regulations*, preventing context bleed and ensuring answer precision.
-- **⚡ Gemini 1.5 Flash** — Low-latency generative responses via the native Google Generative AI SDK, no third-party wrappers.
+- **⚡ Gemini 2.5 Flash** — Low-latency generative responses via the native Google Generative AI SDK, no third-party wrappers.
 - **🏛️ Clean Architecture (Flutter)** — Strict separation of `data`, `domain`, and `presentation` layers; state managed via Provider/Riverpod.
 - **💬 ChatGPT-class UI** — Smooth conversational interface with real-time typing indicators, markdown rendering, and auto-scrolling message feed.
 - **🔒 Secure by Design** — JWT-based user authentication, full chat history persistence, zero secrets in source (`.env` enforced).
@@ -47,7 +47,7 @@ Delleny/
 │   │   ├── rag/
 │   │   │   ├── embedder.py         # Text → vector embeddings
 │   │   │   ├── retriever.py        # FAISS query + metadata filtering
-│   │   │   └── generator.py        # Gemini 1.5 Flash response synthesis
+│   │   │   └── generator.py        # Gemini 2.5 Flash response synthesis
 │   │   ├── models/                 # Pydantic schemas & DB models
 │   │   └── main.py                 # FastAPI app entry point
 │   ├── data/
@@ -130,7 +130,9 @@ cp .env.example .env
 Open `.env` and fill in your values:
 
 ```env
-GOOGLE_API_KEY=your_google_gemini_api_key_here
+OPENAI_API_KEY=your_google_gemini_api_key_here
+OPENAI_MODEL=gemini-2.5-flash
+ENABLE_OPENAI_GENERATION=true
 SECRET_KEY=your_jwt_secret_key_here
 DATABASE_URL=sqlite:///./delleny.db
 ```

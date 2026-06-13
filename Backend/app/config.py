@@ -8,7 +8,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 
 class Settings(BaseSettings):
     openai_api_key: str | None = Field(default=None, alias="OPENAI_API_KEY")
-    openai_model: str = Field(default="gpt-4.1-mini", alias="OPENAI_MODEL")
+    openai_model: str = Field(default="gemini-2.5-flash", alias="OPENAI_MODEL")
     min_confidence: float = Field(default=0.23, alias="MIN_CONFIDENCE")
     max_context_items: int = Field(default=3, alias="MAX_CONTEXT_ITEMS")
     app_name: str = Field(default="Delta AI Assistant Backend", alias="APP_NAME")
