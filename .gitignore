@@ -1,0 +1,16 @@
+# IDEs and OS files
+.idea/
+.vscode/
+.DS_Store
+
+# Backend (Python/FastAPI)
+Backend/venv/
+Backend/env/
+Backend/__pycache__/
+Backend/.env
+Backend/faiss_index/
+
+# Mobile (Flutter)
+mobile/build/
+mobile/.dart_tool/
+mobile/.pub-cache/
